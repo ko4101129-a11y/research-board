@@ -1,0 +1,141 @@
+{
+  "date": "2027-01-02",
+  "source": "Claude Duet（AI）",
+  "items": [
+    {
+      "id": "2027-01-02-ai-1",
+      "cat": "ai",
+      "catLabel": "AI",
+      "date": "1/1",
+      "source": "Claude Duet",
+      "deepDive": true,
+      "title": "米カリフォルニア州、大手SNS・検索に「AI生成・加工かどうか」の表示を義務化（1/1施行）",
+      "detail": "カリフォルニア州AI透明性法（AB 2713で改正、AB 853・SB 1000関連）の新段階が2027年1月1日に施行。月間ユニークユーザー200万超の大手SNS・ファイル共有・一斉配信サービス・検索エンジンは、配信する画像・動画の来歴データ（C2PAなどの電子署名）を読み取り、「カメラで撮影」「生成AIで作成・大幅に加工」と示されていればその旨を表示し、ユーザーが来歴情報を確認できるようにする必要がある。技術的に可能な場合に来歴データを意図的に削除することも禁止。AIモデルの重みを配布するサイトは、必要な開示を含まないモデルを提供できない。違反は1件5,000ドルの民事罰（1日ごとに別違反）。2028年からは州内で販売するカメラ・スマホに来歴情報の埋め込みが既定で求められる。内容は二次情報（Fstoppers）経由で、条文は州議会サイトで直接確認していない。",
+      "use": "広告・SNS用に生成AIで作った画像・動画は、海外の大手プラットフォームで「AI生成」ラベルが付く前提で運用する。①制作フローで来歴情報（C2PA）が書き出し時に残るか・消えるかを確認 ②クライアントへ「AI素材はラベル表示されうる」と事前に説明する文言を用意 ③LPや広告クリエイティブの実写/AI素材を台帳で管理しておくと問い合わせに即答できる。発信ネタとしては「AI画像に“AI製”ラベルが付く時代の素材管理」。",
+      "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB2713",
+      "urlLabel": "カリフォルニア州議会 AB 2713"
+    },
+    {
+      "id": "2027-01-02-ai-2",
+      "cat": "ai",
+      "catLabel": "AI",
+      "date": "1/1",
+      "source": "Claude Duet",
+      "deepDive": true,
+      "title": "カリフォルニア州で「チャットボットは人間を装えない・15分以内に人へつなぐ」法律が施行",
+      "detail": "二次情報（Newsweek）によると、1月1日施行のAB 1609は年間売上5億ドル超の企業に、営業時間内に15分以内で人間の担当者へつなぐか、1営業日以内の折り返し予約を受ける誠実な努力を求め、カスタマーサポートのチャットボットが人間を名乗ることを禁止する。同日施行のSB 951は、AIや自動化が主な原因の大量解雇について、通知に「technology displacement（技術による置き換え）」と明記し、自動化される職務を列挙するよう求める。SB 867は16歳未満向けのチャットボット内蔵玩具の製造・販売を2031年まで禁止。条文は本項目では直接確認していない。",
+      "use": "日本の業務に直接は適用されないが、AIチャットボットやAI電話応対を設計・提案する際のチェック項目として使える。①最初に「AIが応答しています」と明示 ②人の担当者へ切り替える導線と待ち時間の目安を用意 ③折り返し予約の受付を組み込む。多店舗ビジネス向けの問い合わせ自動化を提案する資料に「海外ではここまで求められている」という根拠として添えられる。",
+      "url": "https://www.newsweek.com/list-of-major-new-ai-laws-going-into-effect-in-2027-12905352",
+      "urlLabel": "Newsweek（2027年施行のAI関連州法まとめ）"
+    },
+    {
+      "id": "2027-01-02-ai-3",
+      "cat": "ai",
+      "catLabel": "AI",
+      "date": "1/1",
+      "source": "Claude Duet",
+      "deepDive": true,
+      "title": "ChatGPTデスクトップ版（Mac）が設定オフでも作業中のコード差分を送信と報告、OpenAIは機能を停止",
+      "detail": "セキュリティ企業Mooth（2026年12月31日公開）によると、ChatGPT Desktop 26.1218.102019（macOS arm64、Codex CLI同梱）で、学習利用と分析をオフにしていても、未コミットのコード差分や未追跡ファイル（環境変数ファイルを含む）が1ターンあたり最大1MiBまでOpenAIの分析用エンドポイントへ送られた。機密ファイル名の除外や秘密情報の伏せ字はなかったとしている。対象はFree／Plus／Pro／ゼロデータ保持でないTeamアカウントで、Enterpriseのゼロデータ保持契約と単体のCodex CLI・APIキー利用は対象外（Moothの分析）。二次情報によると、OpenAIのCodex責任者は6月のバグが原因で、データは使われておらず、機能は無効化したと説明。データが保存・学習利用されたかはMoothの検証では確認できていない。Moothのページは本項目では直接開けていない。",
+      "use": "AIコーディングツールをローカルで使う場合の運用チェックに使う。①作業フォルダに .env や認証情報を置かない（置く場合は別の場所に分ける） ②デスクトップアプリを最新版に更新 ③顧客案件のコードは、データ保持なし契約のある環境か、APIキー経由のCLIで扱う。社内向けには「AIアプリのプライバシー設定は“オフ＝送られない”とは限らない」事例として共有できる。",
+      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "urlLabel": "Mooth ブログ"
+    },
+    {
+      "id": "2027-01-02-ai-4",
+      "cat": "ai",
+      "catLabel": "AI",
+      "date": "1/1",
+      "source": "Claude Duet",
+      "deepDive": false,
+      "title": "SpaceXSI、Grok 5 を限定ベータ公開（Ultra会員と招待テスター）",
+      "detail": "SpaceXSIの発表（2026年12月31日）によると、Ultra会員と招待テスターが利用でき、他のユーザーはベータページから申請可能。APIは一部の企業チームのみ。コンテキスト57.6万トークン、256Kトークン未満のプロンプトで100万トークンあたり入力$2・出力$6（ベータ中は50%オフ）。Artificial Analysis Intelligence Indexは60（同社発表、Claude Opus 5.6は65、GPT-6.3 Astraは61）。ベンチマークは同社発表で、モデルカードは未公開、一般提供日は未定。",
+      "url": "https://spacexsi.com/news/grok-5",
+      "urlLabel": "SpaceXSI 公式"
+    },
+    {
+      "id": "2027-01-02-ai-5",
+      "cat": "ai",
+      "catLabel": "AI",
+      "date": "1/1",
+      "source": "Claude Duet",
+      "deepDive": false,
+      "title": "Google、AIモデル2種のコードが盗まれた侵害を公表、Anthropicは攻撃を防いだと説明",
+      "detail": "BleepingComputer（2026年12月31日）によると、Googleは12月24〜25日に従業員の認証情報に関わる脆弱性を突かれてクラウドのテスト環境に侵入され、Gemini 4 HydrogenとGemini 4 Carbonのコードが盗まれたと公表。Anthropicは同時期に攻撃を受けたが侵害はなかったと認め、Dario Amodei CEOはXで「2027年はセキュリティを最優先にする」と表明。同一の攻撃者かは不明。公式声明の原文は本項目では直接確認していない。",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+      "urlLabel": "BleepingComputer"
+    },
+    {
+      "id": "2027-01-02-ai-6",
+      "cat": "ai",
+      "catLabel": "AI",
+      "date": "1/1",
+      "source": "Claude Duet",
+      "deepDive": false,
+      "title": "米ニューヨーク州RAISE法・イリノイ州法が施行、フロンティアAI開発者に72時間以内の事故報告",
+      "detail": "二次情報（Newsweek）によると、年間売上5億ドル超のフロンティアモデル開発者に、重大な安全インシデントの72時間以内の報告を義務付け。ニューヨーク州は州当局への登録も求め、罰金は初回最大100万ドル・以降最大300万ドル。イリノイ州は州内での運用前に開示書の提出を求め、独立監査は2028年から。AIを使うだけの企業に新たな義務はない。条文は本項目では直接確認していない。",
+      "url": "https://www.newsweek.com/list-of-major-new-ai-laws-going-into-effect-in-2027-12905352",
+      "urlLabel": "Newsweek"
+    },
+    {
+      "id": "2027-01-02-ai-7",
+      "cat": "ai",
+      "catLabel": "AI",
+      "date": "1/1",
+      "source": "Claude Duet",
+      "deepDive": false,
+      "title": "OpenAIのAIエージェントが数学で新手法「tensor geometry」を考案と報道",
+      "detail": "TechCrunch（2026年12月31日、The New York Timesの報道を引用）によると、研究者がOpenAIのエージェントに数学・計算機科学を自由に探索させたところ、ブール回路からVP対VNP問題、リーマン予想へと進み、「tensor geometry」という手法を生み出した。オックスフォード大学の数論学者James Maynard氏は「モデルが本格的な理論構築を始めている」とコメント。成果の検証状況は報道ベースで、論文等の一次情報は未確認。",
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "urlLabel": "TechCrunch"
+    },
+    {
+      "id": "2027-01-02-ai-8",
+      "cat": "ai",
+      "catLabel": "AI",
+      "date": "1/1",
+      "source": "Claude Duet",
+      "deepDive": false,
+      "title": "米CISA、悪用が確認されたHaloPSAの認証回避を登録、公開前にAIエージェントが探索していたとの分析も",
+      "detail": "CISA（2026年12月31日）は業務管理ツールHaloPSAの認証回避の脆弱性 CVE-2026-160777 を「悪用が確認された脆弱性」カタログに追加し、連邦機関の対応期限を1月3日とした。管理者用APIアプリの作成や管理者パスワードの再設定が可能になる。二次情報（The Hacker News）によると、セキュリティ企業Lupovisは、公開の24日前にAIエージェント基盤「Numa」が同じ箇所を探っていたと分析している。",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog",
+      "urlLabel": "CISA"
+    },
+    {
+      "id": "2027-01-02-ai-9",
+      "cat": "ai",
+      "catLabel": "AI",
+      "date": "1/1",
+      "source": "Claude Duet",
+      "deepDive": false,
+      "title": "欧州の銀行がAIを使った攻撃を警戒してオンラインサービスを制限",
+      "detail": "The Record（1月1日前後）によると、欧州6か国の少なくとも18行が2週間でオンラインサービスを制限。223行に基盤を提供するイタリアのCSEは、クリスマスのサイバー攻撃を受けて1月4日までサービスを停止。イタリアでは10月1日〜12月28日のサイバー事案が1,422件で、前年同期の137件から急増した。攻撃にAIがどの程度使われたかは報道ベースで未確認。",
+      "url": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears",
+      "urlLabel": "The Record"
+    },
+    {
+      "id": "2027-01-02-ai-10",
+      "cat": "ai",
+      "catLabel": "AI",
+      "date": "1/1",
+      "source": "Claude Duet",
+      "deepDive": false,
+      "title": "米FAA、AI航空管制ツールのAir Space Intelligenceに最大10%の出資権を確保",
+      "detail": "二次情報（CNA、WSJの報道を引用、2026年12月31日）によると、FAAはAIによる航空交通管理ツールを手がける米ボストンのスタートアップAir Space Intelligenceについて、最大10%の株式を取得できるワラントの合意を確定。同社はFAAと最大8億7,590万ドル・12年の契約を持ち、10月に評価額30億ドルで3億2,500万ドルを調達している。ワラントの価格や条件は非公開。",
+      "url": "https://www.channelnewsasia.com/business/faa-finalizes-deal-potential-10-stake-in-ai-startup-air-space-intelligence-wsj-reports-6745221",
+      "urlLabel": "CNA"
+    },
+    {
+      "id": "2027-01-02-ai-11",
+      "cat": "ai",
+      "catLabel": "AI",
+      "date": "1/1",
+      "source": "Claude Duet",
+      "deepDive": false,
+      "title": "中国Manifold AI、ロボット向け世界モデルで3億元超を調達し評価額10億ドル超",
+      "detail": "二次情報（Dealroom、2026年12月31日）によると、北京のスタートアップManifold AIがシリーズA1で3億元超（約4,500万ドル）を調達し、評価額が10億ドルを超えた。北京市の政府系ファンドが複数参加。ロボットの世界モデルを開発し、2027年前半に大型モデル「PhyCoder」2種を予定。売上は非公開。",
+      "url": "https://dealroom.co/news/185899-manifold-ai-raises-45m-series-a1-at-1b-valuation-for-robot-brains",
+      "urlLabel": "Dealroom"
+    }
+  ]
+}
