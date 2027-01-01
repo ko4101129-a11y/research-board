@@ -1,0 +1,107 @@
+{
+  "date": "2027-01-02",
+  "source": "Claude Duet（街・YT）",
+  "items": [
+    {
+      "id": "2027-01-02-city-1",
+      "cat": "city",
+      "catLabel": "街",
+      "date": "1/1",
+      "source": "Claude Duet",
+      "deepDive": true,
+      "title": "2027年の鉄道網：新駅3つ・JR北海道5駅廃止・津軽線と久留里線の一部区間が4/1で廃止",
+      "detail": "元日公開のまとめ記事。新駅は琴電 太田〜仏生山間の「多肥」（2/20、約1.2km複線化）、JR東日本 信越線「豊岡だるま」（3/13、パーク＆ライド駐車場付き）、JR九州 鹿児島線「JR貝塚」（3/13、旧九大箱崎キャンパス付近）。3/13にJR北海道が函館線 然別・山崎・比羅夫、室蘭線 栗岡、宗谷線 瑞穂の5駅を廃止。4/1に津軽線 蟹田〜三厩（28.8km）の定期旅客営業が終わりバス・タクシーへ、久留里線 久留里〜上総亀山（9.6km）はコミュニティバスへ切り替え。岡山電気軌道 東山線の岡山駅前広場乗り入れ（約0.1km）は約1年7カ月ぶりの新線。各日付は事業者発表に基づく記事の記載で、一次発表は個別に要確認。",
+      "use": "新駅周辺（高崎市北部・福岡市東区箱崎・高松市南部）は開業前後で人の流れが変わるため、商圏分析の「開業前ベースライン」を今のうちに取っておく。廃線区間は代替バスのダイヤと停留所を地図に重ね、交通空白地の変化を見る事例として使える。パーク＆ライド付き新駅は、郊外店舗の集客範囲が変わる例として提案資料のネタにできる。",
+      "url": "https://news.railway-pressnet.com/archives/97008",
+      "urlLabel": "鉄道プレスネット"
+    },
+    {
+      "id": "2027-01-02-city-2",
+      "cat": "city",
+      "catLabel": "街",
+      "date": "1/1",
+      "source": "Claude Duet",
+      "deepDive": true,
+      "title": "Waymo、嵐でサンフランシスコ湾岸・LA・サンディエゴのロボタクシーを相次ぎ停止→SFは12/31夜に前倒し再開",
+      "detail": "Waymoは12/29から嵐のためサンフランシスコ湾岸エリアのサービスを停止し、1/1再開予定としていたが、12/31夜に前倒しで再開（1/1更新の情報、SF Chronicle報道を引用）。LAは12/30から停止し大晦日も停止継続、サンディエゴも12/31に停止。湾岸エリアの天候による停止は6週間で少なくとも3回目で、11月には冠水路で少なくとも5台が立ち往生したと市長が述べたと報じられている。Tesla Cybercabも大雨では走らない方針とされる（YouTuber経由の情報で未確認）。記事は欧州のTesla系ニュースサイトによる二次情報のまとめ。",
+      "use": "国内でも2027年に都内で無人タクシーの商用化が予定されているため、「悪天候で止まる移動手段」が店舗の来店計画や雨の日施策に与える影響を考える材料になる。モビリティ前提の集客提案では、天候による運休リスクを注記として入れる根拠に使える。",
+      "url": "https://teslant.com/en/news/waymo-stops-robotaxis-san-francisco-bay-area-rain-until-1-january-2027-cybercab-limit-2026-12",
+      "urlLabel": "TeslAnt（二次情報まとめ）"
+    },
+    {
+      "id": "2027-01-02-city-3",
+      "cat": "city",
+      "catLabel": "街",
+      "date": "1/1",
+      "source": "Claude Duet",
+      "deepDive": true,
+      "title": "カリフォルニア州で自動運転車の遠隔操作・事故対応のルール（SB 1246）が1/1施行",
+      "detail": "自動運転車を遠隔で運転・支援する担当者は米国内にいて、カリフォルニア州で有効な適切な免許を持つことが必要になる。事故や緊急要請の際、メーカーは地元の対応技術者を速やかに派遣する義務を負う。DMV（州の車両局）は2028年7月1日までに到着時間の目安を定める。一部の義務は条文で定める後日から。施行日と内容は法令まとめサイトの記載に基づき、条文での最終確認は未実施。",
+      "use": "ロボタクシーが地域に入るときは「遠隔監視」「現地駆けつけ」の体制が制度で求められる流れが見える。国内の自動運転実証の自治体向け説明や、モビリティ×エリアの提案資料で、海外の制度比較として1枚にまとめられる。",
+      "url": "https://calmatters.digitaldemocracy.org/bills/ca_202520260sb1246",
+      "urlLabel": "CalMatters Digital Democracy（法案情報）"
+    },
+    {
+      "id": "2027-01-02-city-4",
+      "cat": "city",
+      "catLabel": "街",
+      "date": "1/1",
+      "source": "Claude Duet",
+      "deepDive": false,
+      "title": "正月に寒波、日本海側中心に大雪の恐れ　北陸では短時間で積雪急増の見込み",
+      "detail": "1/1 16:30公開。日本海側を中心に大雪の恐れがあり、交通への影響に警戒を呼びかけ。具体的な積雪量の数値は記事になし。同ページの関連見出しでは、JR西日本が1/2も因美線の一部区間を計画運休、瀬戸中央道で強風による二輪車通行止めと50km/h規制と伝えている（関連見出しのみで本文は未確認）。",
+      "url": "https://news.ksb.co.jp/ann/article/17175367",
+      "urlLabel": "KSB瀬戸内海放送（ANN）"
+    },
+    {
+      "id": "2027-01-02-city-5",
+      "cat": "city",
+      "catLabel": "街",
+      "date": "1/1",
+      "source": "Claude Duet",
+      "deepDive": false,
+      "title": "ニューヨーク州：州内従業員500人以上の大手小売チェーンに、緊急時のサイレント通報ボタン設置を義務化（1/1施行）",
+      "detail": "緊急時に店内の管理者や警備に無音で知らせるボタンの提供が1/1から必要に。あわせて1/3にPort Authorityの橋・トンネル通行料とPATH運賃（1回3.25ドル→3.50ドル）が上がり、1/17には配達アプリが正当な理由なく配達員を停止することを禁じる市条例が施行される。記事は12/22公開のまとめで、1/1は施行日。",
+      "url": "https://secretnyc.co/new-york-city-laws-drivers-shoppers-renters/",
+      "urlLabel": "Secret NYC（まとめ記事）"
+    },
+    {
+      "id": "2027-01-02-city-6",
+      "cat": "city",
+      "catLabel": "街",
+      "date": "1/2",
+      "source": "Claude Duet",
+      "deepDive": false,
+      "title": "米国の元日営業：Walmart・Target・Home Depot・主要ドラッグストアは営業、Costco・Sam's Club・Aldi・Trader Joe's は休業",
+      "detail": "米国時間1/1朝（日本時間1/2未明）公開。営業はWalmart、Target、Home Depot、Walgreens、CVS、Kroger（薬局は休み）、Kohl's、H-E-B、Meijer、Whole Foods（多くの店で時短）、McDonald's、Starbucks、Chipotle、Burger King。休業はCostco、Sam's Club、Aldi、Trader Joe's。各社の一次発表は記事に示されておらず未確認。",
+      "url": "https://political.org/2027/01/01/new-years-day-2027-most-retailers-open-banks-and-post-offices-closed",
+      "urlLabel": "Political.org"
+    },
+    {
+      "id": "2027-01-02-media-1",
+      "cat": "media",
+      "catLabel": "YouTube",
+      "date": "1/1",
+      "source": "Claude Duet",
+      "deepDive": true,
+      "title": "横田秀珠「2027年のネットビジネス予測」：検索は生成AIに引用される対策へ、GoogleマップとAIの連携で地図集客が変わる",
+      "detail": "元日朝公開（約15分）。2018年から続く元旦予測の振り返りのあと、検索集客は生成AIに引用・推薦される対策へ移る、指名検索対策とAIによる広告の自動出稿、AIエージェントによるパソコン操作の代行、買い物をAIに相談する「第4のモール」、LINE公式アカウントのAI機能とLINEミニアプリ、GoogleマップとAIの連携による地図集客の変化、などを章立てで解説。",
+      "use": "11:53の「GoogleマップとAIの連携で変わる地図集客」は、多店舗ビジネスのMEO・エリア集客の提案にそのまま関係する。章ごとの主張を社内勉強会の論点リストにし、自社クライアントで検証できる項目（指名検索数、マップ経由の行動数）に置き換えて使える。",
+      "url": "https://www.youtube.com/watch?v=IdGmh2vwRy8",
+      "urlLabel": "YouTube：ネットビジネス・アナリスト横田秀珠"
+    },
+    {
+      "id": "2027-01-02-media-2",
+      "cat": "media",
+      "catLabel": "YouTube",
+      "date": "1/1",
+      "source": "Claude Duet",
+      "deepDive": true,
+      "title": "EXIDEA「2027年AI検索対策の未来予測」：アクセスが来ないAI検索では問い合わせを指標に、言及率はプロンプト設計で変わる",
+      "detail": "元日朝公開（約10分）。米国の動きをもとに、AI検索で変わる顧客行動とLLMO対策の予算配分、流入が発生しにくいAI検索で追うべき指標は問い合わせであること、プロンプトデータとSFA（営業管理）の活用、言及率の測り方の落とし穴と会話シナリオの重要性、監視から実行の自動化へ進む流れを解説。BtoBのマーケティング責任者向け。自社サービスの紹介を含む。",
+      "use": "AI検索の効果をクリック数ではなく問い合わせ・来店で測る考え方は、広告の月次実績報告にAI経由の評価軸を足すときの根拠になる。「言及率はプロンプト次第で変わる」点は、AI検索の計測を提案する際の注意書きとして使える。",
+      "url": "https://www.youtube.com/watch?v=iJWdvfTo93Y",
+      "urlLabel": "YouTube：AI想起チャンネル（EXIDEA）"
+    }
+  ]
+}
