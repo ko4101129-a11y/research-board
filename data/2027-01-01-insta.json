@@ -1,0 +1,20 @@
+{
+  "date": "2027-01-01",
+  "source": "Muse",
+  "items": [
+    {
+      "id": "2027-01-01-ig-sample-1",
+      "cat": "media",
+      "catLabel": "Instagram",
+      "date": "サンプル枠",
+      "source": "Muse（サンプル）",
+      "isSample": true,
+      "deepDive": true,
+      "title": "【表示見本】Museが週2回（火・金）Instagramから拾った「伸びている型・生の疑問」がここに自動合算されます",
+      "detail": "本番接続前のサンプル枠です。Museがこのリポジトリの data/YYYY-MM-DD-insta.json を追加すると、自動でこの欄に置き換わり、Claude Duetの調査結果と1画面に合算されます。",
+      "use": "※サンプル枠（本番接続後、ここにインスタ起点の企画・発信切り口が入ります）",
+      "url": "",
+      "urlLabel": ""
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+name: Rebuild data index
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'data/*-web.json'
+      - 'data/*-insta.json'
+
+permissions:
+  contents: write
+
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generate data/index.json
+        run: |
+          python3 - <<'EOF'
+          import glob, json, os, re
+
+          dates = set()
+          insta_dates = set()
+          for path in glob.glob('data/*.json'):
+              name = os.path.basename(path)
+              m = re.match(r'^(\d{4}-\d{2}-\d{2})-(web|insta)\.json$', name)
+              if not m:
+                  continue
+              dates.add(m.group(1))
+              if m.group(2) == 'insta':
+                  insta_dates.add(m.group(1))
+
+          sorted_dates = sorted(dates, reverse=True)
+          latest_insta = max(insta_dates) if insta_dates else None
+          payload = {"dates": sorted_dates, "latestInsta": latest_insta}
+
+          with open('data/index.json', 'w', encoding='utf-8') as f:
+              json.dump(payload, f, ensure_ascii=False, indent=2)
+              f.write('\n')
+          EOF
+      - name: Commit updated index
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          if ! git diff --quiet data/index.json; then
+            git add data/index.json
+            git commit -m "chore: rebuild data/index.json [skip ci]"
+            git push
+          fi
