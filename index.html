@@ -491,9 +491,16 @@ async function loadDate(dateStr) {
   selected.clear();
   showFallback = false;
 
-  const [webData, sameDayInsta] = await Promise.all([
-    fetchJson(`data/${dateStr}-web.json`),
-    fetchJson(`data/${dateStr}-insta.json`)
+  const dayFiles = Array.isArray(indexData.files?.[dateStr])
+    ? indexData.files[dateStr]
+    : [`${dateStr}-web.json`, `${dateStr}-insta.json`];
+
+  const nonInstaFiles = dayFiles.filter((f) => !f.endsWith("-insta.json"));
+  const sameDayInstaFile = dayFiles.find((f) => f.endsWith("-insta.json"));
+
+  const [webPayloads, sameDayInsta] = await Promise.all([
+    Promise.all(nonInstaFiles.map((f) => fetchJson(`data/${f}`))),
+    sameDayInstaFile ? fetchJson(`data/${sameDayInstaFile}`) : Promise.resolve(null)
   ]);
 
   let instaData = sameDayInsta;
@@ -507,8 +514,8 @@ async function loadDate(dateStr) {
     }
   }
 
-  const webItems = normalizeItems(webData?.items, "Claude Duet");
-  const instaItems = normalizeItems(instaData?.items, "Muse");
+  const webItems = webPayloads.flatMap((p) => normalizeItems(p?.items, p?.source || "Claude Duet"));
+  const instaItems = normalizeItems(instaData?.items, instaData?.source || "Muse");
   if (instaDateUsed && instaDateUsed !== dateStr) {
     instaItems.forEach((x) => {
       if (!x.isSample) x.source = `Muse（${instaDateUsed.slice(5).replace("-", "/")}更新）`;

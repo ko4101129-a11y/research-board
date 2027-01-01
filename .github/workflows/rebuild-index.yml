@@ -4,8 +4,8 @@ on:
   push:
     branches: [main]
     paths:
-      - 'data/*-web.json'
-      - 'data/*-insta.json'
+      - 'data/*.json'
+      - '!data/index.json'
 
 permissions:
   contents: write
@@ -20,20 +20,27 @@ jobs:
           python3 - <<'EOF'
           import glob, json, os, re
 
-          dates = set()
+          by_date = {}
           insta_dates = set()
-          for path in glob.glob('data/*.json'):
+          for path in sorted(glob.glob('data/*.json')):
               name = os.path.basename(path)
-              m = re.match(r'^(\d{4}-\d{2}-\d{2})-(web|insta)\.json$', name)
+              if name == 'index.json':
+                  continue
+              m = re.match(r'^(\d{4}-\d{2}-\d{2})-([a-z0-9_-]+)\.json$', name)
               if not m:
                   continue
-              dates.add(m.group(1))
-              if m.group(2) == 'insta':
-                  insta_dates.add(m.group(1))
+              dt, kind = m.group(1), m.group(2)
+              by_date.setdefault(dt, []).append(name)
+              if kind == 'insta':
+                  insta_dates.add(dt)
 
-          sorted_dates = sorted(dates, reverse=True)
+          sorted_dates = sorted(by_date.keys(), reverse=True)
           latest_insta = max(insta_dates) if insta_dates else None
-          payload = {"dates": sorted_dates, "latestInsta": latest_insta}
+          payload = {
+              "dates": sorted_dates,
+              "files": {d: by_date[d] for d in sorted_dates},
+              "latestInsta": latest_insta
+          }
 
           with open('data/index.json', 'w', encoding='utf-8') as f:
               json.dump(payload, f, ensure_ascii=False, indent=2)
