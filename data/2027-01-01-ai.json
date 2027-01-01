@@ -1,0 +1,141 @@
+{
+  "date": "2027-01-01",
+  "source": "Claude Duet（AI）",
+  "items": [
+    {
+      "id": "2027-01-01-ai-1",
+      "cat": "ai",
+      "catLabel": "AI",
+      "date": "1/1",
+      "source": "Claude Duet",
+      "deepDive": true,
+      "title": "Gemini 3.8 Flash／3.6 Flash のAPI料金が本日から2倍に",
+      "detail": "Google公式の料金ページによると、Gemini 3.8 Flash と 3.6 Flash の標準（有料ティア）料金は2026年12月31日までの入力$0.75／出力$3.75（100万トークンあたり、出力は思考トークン込み）から、2027年1月1日以降は入力$1.50／出力$7.50に上がる。コンテキストキャッシュの保存料金も同日に変更。二次情報（AI Weekly）ではFlash TTSとバッチ料金も倍になり、Flash-Liteは据え置きとされるが、TTS・バッチ・Flash-Liteの数字は公式ページで未確認。",
+      "use": "Flash系APIを使う自動化（要約・分類・定期リサーチ等）は月額コストが約2倍になる前提で見直す。①処理量×新単価で今月の見込み額を試算 ②軽い処理はFlash-Liteや他社の小型モデルへ振り分けて比較検証 ③キャッシュ利用の設定を再確認。発信ネタとしては「API料金の“お試し価格”終了に備えるチェックリスト」にできる。",
+      "url": "https://aistudio.google.com/docs/pricing",
+      "urlLabel": "Google AI Studio 料金ページ"
+    },
+    {
+      "id": "2027-01-01-ai-2",
+      "cat": "ai",
+      "catLabel": "AI",
+      "date": "1/1",
+      "source": "Claude Duet",
+      "deepDive": true,
+      "title": "Claude Opus 5.6／Sonnet 5.6 が一般提供、Enterpriseは1/5に既定設定が更新",
+      "detail": "Anthropic公式changelog（2026年12月21日）によると、Opus 5.6は大規模コードベースの監査や障害の原因追跡など数時間かかる作業を少ない指示でこなせ、図表や3Dデザインの読み取りも向上。Sonnet 5.6はバグ修正・レポート作成・フォーム入力など大量の日常業務向けで、思考が常時オン。料金は5.5と同じ（公式ページに金額の記載なし）。有料プランのClaudeアプリとClaude Codeで利用可、Sonnet 5.6は無料プランでも利用可。EnterpriseはOFFが既定で、1月5日に現在の設定に基づき利用可否と既定モデルが更新される（オーナーが事前に拒否すれば対象外）。APIのモデルIDは claude-opus-5-6／claude-sonnet-5-6。APIの挙動変更として、構造化出力がスキーマ一致を保証しなくなり、思考サマリーはストリーミングされなくなった。",
+      "use": "APIで構造化出力（JSON）に頼る処理は、5.6へ切り替える前にスキーマ検証と再試行の処理を入れておく。長時間のコード監査やドキュメント整理はOpus 5.6、日々の定型作業はSonnet 5.6と使い分けを検証。組織で使っている場合は1/5の既定変更前に管理画面の設定を確認しておく。",
+      "url": "https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6",
+      "urlLabel": "Claude 公式 changelog"
+    },
+    {
+      "id": "2027-01-01-ai-3",
+      "cat": "ai",
+      "catLabel": "AI",
+      "date": "1/1",
+      "source": "Claude Duet",
+      "deepDive": true,
+      "title": "米コロラド州のAI規制2法が本日施行（自動意思決定とチャットボット）",
+      "detail": "二次情報（MLQ.ai）によると、SB 26-189（自動意思決定技術＝ADMT法）は教育・雇用・住宅・金融・保険・医療・行政サービスの重要な判断に実質的に影響するAIを対象に、利用者への通知、不利な判断から30日以内の平易な説明、データ訂正と人による再審査の機会、3年以上の記録保存を求める。2027年1月1日以降の判断が対象で、州司法長官が執行し、2030年1月1日まで60日間の是正猶予がある。HB 26-1263（会話型AIチャットボット法）は、1日の最初の利用時と連続利用中は3時間ごとにAIであることの表示、自殺・自傷の話題での相談窓口への案内、専門家を装う表示の禁止、年齢推定と未成年者向けの制限を求め、2027年7月1日から年次報告が始まる。条文は州議会サイトで公開されているが、本項目は条文を直接確認していない。",
+      "use": "日本の業務に直接は適用されないが、「AIが関わる判断は通知・説明・人による見直しを用意する」という考え方は、AIを使った顧客対応や選考・審査の設計チェックリストとしてそのまま使える。チャットボットを作る際の「AIであることの表示」「相談窓口への誘導」も実装の参考にできる。",
+      "url": "https://leg.colorado.gov/bills/sb26-189",
+      "urlLabel": "コロラド州議会 SB26-189"
+    },
+    {
+      "id": "2027-01-01-ai-4",
+      "cat": "ai",
+      "catLabel": "AI",
+      "date": "1/1",
+      "source": "Claude Duet",
+      "deepDive": false,
+      "title": "OpenAI、GPT-6.3 Astra を公開（音声・動画の理解と長時間の持続モード）",
+      "detail": "OpenAI公式によると、ChatGPTとCodex（Plus／Pro／Business／Edu／Enterprise）とAPI（gpt-6.3-astra）で順次提供。API料金は100万トークンあたり入力$8・キャッシュ入力$0.40・出力$40でGPT-6.2 Astraと同じ。音声・動画をネイティブに理解し、Codex とResponses APIで数時間〜1日超の作業向けの持続モードを追加。Terminal-Bench 4.1で67.3%、Plus／Pro／Businessの利用上限は6.2の3倍。公開日は公式ページに明記なし。",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "urlLabel": "OpenAI 公式ブログ"
+    },
+    {
+      "id": "2027-01-01-ai-5",
+      "cat": "ai",
+      "catLabel": "AI",
+      "date": "1/1",
+      "source": "Claude Duet",
+      "deepDive": false,
+      "title": "Google Workspace に Gemini agent と専用エージェント「minis」",
+      "detail": "Google公式（2026年12月9日）によると、目的を伝えるとGmail・Docs・Sheets・Slides・Drive・Chatをまたいで作業するGemini agentと、専用アカウントを持つチーム用／個人用の「minis」をプレビュー提供。メール送信など外部への操作は承認を求める。JiraやSlackなどはMCPで接続。Business Standard／Plusの新規顧客から提供、既存顧客は今後数週間で段階導入。Education・個人向けGoogle Oneは対象外。",
+      "url": "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace",
+      "urlLabel": "Google Workspace 公式ブログ"
+    },
+    {
+      "id": "2027-01-01-ai-6",
+      "cat": "ai",
+      "catLabel": "AI",
+      "date": "1/1",
+      "source": "Claude Duet",
+      "deepDive": false,
+      "title": "River AI、2.66兆パラメータのオープンウェイトモデル River-1-Base を公開",
+      "detail": "River AI公式（2026年12月31日）によると、総パラメータ2.66兆・1トークンあたり有効52.8BのMoEモデルで、ネイティブ100万トークンのコンテキスト。15.42兆トークンで学習。独自の River Open Model License で商用利用・ファインチューニング・蒸留・再配布が可能（派生物名に「River」を含める条件）。重みはHugging Faceで公開、事後学習は同社APIで提供。",
+      "url": "https://river.ai/river-1-base",
+      "urlLabel": "River AI 公式"
+    },
+    {
+      "id": "2027-01-01-ai-7",
+      "cat": "ai",
+      "catLabel": "AI",
+      "date": "1/1",
+      "source": "Claude Duet",
+      "deepDive": false,
+      "title": "Tencent Cloud、AIエージェント用サンドボックス Cube Sandbox 1.0 を予告",
+      "detail": "Tencent Cloudの発表（2026年12月31日）によると、AIエージェントのコード実行環境をまとめて動かすオープンソース基盤（Apache 2.0）の正式版1.0をプレビュー。単体サンドボックスの平均コールドスタートは60ミリ秒未満（同社ベンチマーク）。2026年4月にオープンソース化済みで、正式版の公開日は未定。",
+      "url": "https://www.prnewswire.co.uk/news-releases/tencent-cloud-previews-cube-sandbox-1-0--an-open-source-sandbox-platform-for-ai-agents-at-scale-302975792.html",
+      "urlLabel": "Tencent Cloud プレスリリース"
+    },
+    {
+      "id": "2027-01-01-ai-8",
+      "cat": "ai",
+      "catLabel": "AI",
+      "date": "1/1",
+      "source": "Claude Duet",
+      "deepDive": false,
+      "title": "Alibaba、画像モデル Qwen-Image-3.5 と音声合成 Qwen-Audio-4-TTS を公開（重みは非公開）",
+      "detail": "二次情報（Latent Space）によると、Qwen-Image-3.5はArtificial Analysisの画像モデル順位で3位、QwenCloudとfalで提供、出力は1K画像あたり$0.012。Qwen-Audio-4-TTSは英語の音声アリーナで1位、日本語の評価は未確認。両方ともオープンウェイトは出ていない。公式ブログの内容は本項目では直接確認していない。",
+      "url": "https://qwen.ai/blog?id=qwen-image-3.5",
+      "urlLabel": "Qwen 公式ブログ"
+    },
+    {
+      "id": "2027-01-01-ai-9",
+      "cat": "ai",
+      "catLabel": "AI",
+      "date": "1/1",
+      "source": "Claude Duet",
+      "deepDive": false,
+      "title": "米イリノイ州・ニューヨーク州でフロンティアAI開発者向けの安全規制が施行",
+      "detail": "二次情報（AI Affairs、AP通信の報道を引用）によると、1月1日から大規模なAIモデルの開発者に、生物兵器・停電・大規模ハッキングなどの重大事故を防ぐ手順の整備を義務付け。イリノイ州は独立監査人による遵守確認も求める。同日、カリフォルニア州ではチャットボット内蔵玩具の販売が4年間禁止に。条文の一次情報は未確認。",
+      "url": "https://apnews.com/article/new-state-laws-ai-pets-guns-fa7200971424f0627078529a39015fab",
+      "urlLabel": "AP通信"
+    },
+    {
+      "id": "2027-01-01-ai-10",
+      "cat": "ai",
+      "catLabel": "AI",
+      "date": "1/1",
+      "source": "Claude Duet",
+      "deepDive": false,
+      "title": "AI録音機のPlaud、クラウド保管の録音とAI要約への不正アクセスを公表",
+      "detail": "二次情報（AI Weekly）によると、AI録音機メーカーPlaudのAWS上のクラウドストレージに不正アクセスがあり、一部顧客の録音データとAI要約が対象となった。悪用は確認されていないとしている。影響範囲などはPlaudの告知ページで要確認（本項目では告知本文を直接確認していない）。",
+      "url": "https://security.plaud.ai/notice",
+      "urlLabel": "Plaud セキュリティ告知"
+    },
+    {
+      "id": "2027-01-01-ai-11",
+      "cat": "ai",
+      "catLabel": "AI",
+      "date": "1/1",
+      "source": "Claude Duet",
+      "deepDive": false,
+      "title": "Vercel AI Gateway で Kimi K3.2 Flash が監査済みゼロデータ保持で利用可能に",
+      "detail": "Vercelのchangelog見出しによると、Moonshot AIのKimi K3.2 FlashをAI Gateway経由で、監査済みのゼロデータ保持（入力データを保存しない）条件で使えるようになった。料金・提供日などの詳細は本項目では未確認。",
+      "url": "https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-audited-zdr-in-ai-gateway",
+      "urlLabel": "Vercel Changelog"
+    }
+  ]
+}
