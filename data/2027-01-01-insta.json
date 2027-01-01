@@ -3,18 +3,82 @@
   "source": "Muse",
   "items": [
     {
-      "id": "2027-01-01-ig-sample-1",
+      "id": "2027-01-01-ig-1",
       "cat": "media",
       "catLabel": "Instagram",
-      "date": "サンプル枠",
-      "source": "Muse（サンプル）",
-      "isSample": true,
+      "date": "1/1",
+      "source": "Muse",
       "deepDive": true,
-      "title": "【表示見本】Museが週2回（火・金）Instagramから拾った「伸びている型・生の疑問」がここに自動合算されます",
-      "detail": "本番接続前のサンプル枠です。Museがこのリポジトリの data/YYYY-MM-DD-insta.json を追加すると、自動でこの欄に置き換わり、Claude Duetの調査結果と1画面に合算されます。",
-      "use": "※サンプル枠（本番接続後、ここにインスタ起点の企画・発信切り口が入ります）",
-      "url": "",
-      "urlLabel": ""
+      "title": "【発信参考】元日に「年末年始のタスク整理」をアニメ調リールで出す季節フック",
+      "detail": "定時退社を叶えるAI活用メモ（@ai_skill_memo）が1/1 12:21に、年末年始に膨らんだタスクの整理法を、パステル調のアニメ風ビジュアルと小さなロボットキャラクターで解説するリールを投稿。季節の節目に合わせた悩み（タスクが山積み）を冒頭に置く型で、顔出しなし・キャラクター進行で作れる構成。",
+      "use": "自分の発信では、元日・月初・月曜など節目の朝に「今日やることを3つに絞る」型を固定し、冒頭1秒で季節の悩みを名指しする。キャラクター進行なら顔出しなしで量産できる。",
+      "url": "https://www.instagram.com/reel/Dho0rhTA4Pp/",
+      "urlLabel": "Instagram投稿"
+    },
+    {
+      "id": "2027-01-01-ig-2",
+      "cat": "media",
+      "catLabel": "Instagram",
+      "date": "12/29",
+      "source": "Muse",
+      "deepDive": true,
+      "title": "【発信参考】「AIを使っているのに忙しさが減らない」原因は任せ方、という切り口のカルーセル",
+      "detail": "@frymetothesun が12/29に7枚カルーセル「AIで仕事を楽にする」を投稿。1枚目で「AIを使っているのに忙しさが減らないのは任せ方の問題」と問題提起し、2〜6枚目で4ステップの任せ方を提示する構成。ツール紹介ではなく使い方の型を教える保存型の作り。",
+      "use": "会社員向け発信では「ツールの名前」より「任せ方の型」を1枚目で約束すると保存されやすい。自分の講座の切り口（ChatGPTを使っているのに時間が減っていない会社員）とそのまま重なるので、固定投稿の冒頭にも使える。",
+      "url": "https://www.instagram.com/p/DhhoS1LiBGf/",
+      "urlLabel": "Instagram投稿"
+    },
+    {
+      "id": "2027-01-01-ig-3",
+      "cat": "media",
+      "catLabel": "Instagram",
+      "date": "12/25",
+      "source": "Muse",
+      "deepDive": true,
+      "title": "【店舗支援】「カフェアカウントをゼロから運用するなら ep.01」連載型リールに反応",
+      "detail": "カフェオーナー向け集客メンターのAsukaさん（@sweets.mentor.asuka）が12/25に投稿したリールは、いいね180・コメント28（確認時点）。冒頭テロップは「もしカフェアカウントを私がゼロから運用するなら ep.01」で、連載の第1話として次回への期待を作る型。",
+      "use": "店舗支援の提案では、単発ノウハウより「ゼロから運用するなら」の連載型で見せると、店主が自分ごと化しやすい。工務店・カフェ向けの発信や提案資料の構成にも転用できる。",
+      "url": "https://www.instagram.com/reel/DhZxB-lBuqc/",
+      "urlLabel": "Instagram投稿"
+    },
+    {
+      "id": "2027-01-01-ig-4",
+      "cat": "media",
+      "catLabel": "Instagram",
+      "date": "12/31",
+      "source": "Muse",
+      "deepDive": true,
+      "title": "【店舗支援】カフェ・飲食店向け「集客できるアカウント運用」9枚カルーセルの教科書型",
+      "detail": "きょうた｜カフェの伝え方（@kyota.cafe.design）が12/31に、カフェ・飲食店オーナー向けにアカウント運用で集客する技術をまとめた9枚カルーセルを投稿。1枚目で対象と約束を明示し、保存して後で見返す教科書型の構成。",
+      "use": "店舗向け支援では、リールで興味を引き、カルーセルで手順を保存させる2段構えが使える。提案時はこの型を「店のアカウント診断チェックリスト」として渡すと価値が伝わりやすい。",
+      "url": "https://www.instagram.com/p/DhlCgBOmQDB/",
+      "urlLabel": "Instagram投稿"
+    },
+    {
+      "id": "2027-01-01-ig-5",
+      "cat": "media",
+      "catLabel": "Instagram",
+      "date": "12/31",
+      "source": "Muse",
+      "deepDive": true,
+      "title": "【先行トレンド】Google公式が12月のGemini更新をカルーセルで総まとめ、反応大",
+      "detail": "Google Gemini公式（@googlegemini）が12/31に12月の「Gemini Drops」更新をまとめたカルーセルを投稿し、いいね約8,200・コメント150（確認時点）。画像生成の作例と、先回りして動くGeminiエージェントの紹介が中心。公式アカウントが月次まとめをカルーセルで出す形が定着している。",
+      "use": "AI活用の発信では、公式の月次まとめが出た直後に「会社員の仕事で使えるのはこの1つ」と絞って解説すると、情報の速さと実用性を両立できる。街・店舗の企画でも画像生成の作例は訴求材料になる。",
+      "url": "https://www.instagram.com/p/DhlQlfSH7Py/",
+      "urlLabel": "Instagram投稿"
+    },
+    {
+      "id": "2027-01-01-ig-6",
+      "cat": "media",
+      "catLabel": "Instagram",
+      "date": "12/30",
+      "source": "Muse",
+      "deepDive": true,
+      "title": "【先行トレンド】新サービス「AI支援さん」の発表をAIニュース系アカウントが速報",
+      "detail": "AI work news（@ai_work_news）が12/30に、12/29夜に発表された新サービス「AI支援さん」（Papageno運営）を図解で速報。AIコンサルティング系の新サービスが、Webニュースより先にインスタのニュース系アカウントで図解されて回る流れが見える。",
+      "use": "新しいAIサービスの発表は、まずインスタのニュース系アカウントで拾い、自分の仕事・店舗支援に使えるか1行で判定してから深掘りする運用が速い。発信ネタの仕入れ先として固定できる。",
+      "url": "https://www.instagram.com/p/DhkM1cxG9gj/",
+      "urlLabel": "Instagram投稿"
     }
   ]
 }
